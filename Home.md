@@ -1,0 +1,2 @@
+Welcome to the RecSide wiki!
+RECSIDE HAS JUST STARTED ITS COMING NEXT YEAR I GOTTA FINISH IT ANY collaborations. THIS IS WHAT IT IS. "RecSide " Is A rec room 2026 Version with better Ai, Chat, Game, And version. You Can do more things Join the Fun for Fun. Put The R in revival
